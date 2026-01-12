@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TimeRun.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\TimeRunEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\TimeRun">
+      <UniqueIdentifier>{16160739-D5C7-3B36-8A07-63F836062A6C}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\TimeRun\TimeRun.Build.cs">
+      <Filter>Source\TimeRun</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\TimeRun\TimeRun.cpp">
+      <Filter>Source\TimeRun</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\TimeRun.h">
+      <Filter>Source\TimeRun</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\TimeRunCharacter.cpp">
+      <Filter>Source\TimeRun</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\TimeRunCharacter.h">
+      <Filter>Source\TimeRun</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\TimeRunGameMode.cpp">
+      <Filter>Source\TimeRun</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\TimeRunGameMode.h">
+      <Filter>Source\TimeRun</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\TimeRunPlayerController.cpp">
+      <Filter>Source\TimeRun</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\TimeRunPlayerController.h">
+      <Filter>Source\TimeRun</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Combat">
+      <UniqueIdentifier>{27FDE1BC-12F9-3E2A-BC24-D85B6892E638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\TimeRun\Variant_Combat\AI">
+      <UniqueIdentifier>{61E459BC-56E2-3539-8285-0697ED4CC265}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatAIController.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatAIController.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatEnemy.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatEnemy.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatEnemySpawner.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatEnemySpawner.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatStateTreeUtility.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\CombatStateTreeUtility.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\EnvQueryContext_Danger.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\EnvQueryContext_Danger.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\AI\EnvQueryContext_Player.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\AI\EnvQueryContext_Player.h">
+      <Filter>Source\TimeRun\Variant_Combat\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Combat\Animation">
+      <UniqueIdentifier>{E500F1AB-AF70-3492-99E3-EB35083FCEDC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_CheckChargedAttack.h">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_CheckCombo.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_CheckCombo.h">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_DoAttackTrace.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Animation\AnimNotify_DoAttackTrace.h">
+      <Filter>Source\TimeRun\Variant_Combat\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\CombatCharacter.cpp">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\CombatCharacter.h">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\CombatGameMode.cpp">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\CombatGameMode.h">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\CombatPlayerController.cpp">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\CombatPlayerController.h">
+      <Filter>Source\TimeRun\Variant_Combat</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Combat\Gameplay">
+      <UniqueIdentifier>{11F4F2D3-2F75-3A2D-B79C-405C267FDF32}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatActivationVolume.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatActivationVolume.h">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatCheckpointVolume.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatCheckpointVolume.h">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatDamageableBox.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatDamageableBox.h">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatDummy.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatDummy.h">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatLavaFloor.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Gameplay\CombatLavaFloor.h">
+      <Filter>Source\TimeRun\Variant_Combat\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Combat\Interfaces">
+      <UniqueIdentifier>{F129B598-E09E-3EA2-91E3-BD111A8EB83B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatActivatable.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatActivatable.h">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatAttacker.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatAttacker.h">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatDamageable.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\Interfaces\CombatDamageable.h">
+      <Filter>Source\TimeRun\Variant_Combat\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Combat\UI">
+      <UniqueIdentifier>{DB55A9EA-2AE2-3FF6-B8C2-17F0851F4DD6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Combat\UI\CombatLifeBar.cpp">
+      <Filter>Source\TimeRun\Variant_Combat\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Combat\UI\CombatLifeBar.h">
+      <Filter>Source\TimeRun\Variant_Combat\UI</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_Platforming">
+      <UniqueIdentifier>{C3706D1E-2D61-3743-AE1F-AD85CF14756C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\TimeRun\Variant_Platforming\Animation">
+      <UniqueIdentifier>{A9010349-14C6-3164-AAA9-AEDDDAC7CFEA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Platforming\Animation\AnimNotify_EndDash.cpp">
+      <Filter>Source\TimeRun\Variant_Platforming\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Platforming\Animation\AnimNotify_EndDash.h">
+      <Filter>Source\TimeRun\Variant_Platforming\Animation</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingCharacter.cpp">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingCharacter.h">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingGameMode.cpp">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingGameMode.h">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingPlayerController.cpp">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_Platforming\PlatformingPlayerController.h">
+      <Filter>Source\TimeRun\Variant_Platforming</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_SideScrolling">
+      <UniqueIdentifier>{7189FCC6-B7E7-3BA5-92FA-F8B5F54C7731}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\TimeRun\Variant_SideScrolling\AI">
+      <UniqueIdentifier>{FE30F764-C6FF-3D23-9163-2CA12E5C789C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingAIController.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingAIController.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingNPC.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingNPC.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\AI\SideScrollingStateTreeUtility.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_SideScrolling\Gameplay">
+      <UniqueIdentifier>{722C6465-8B65-355F-825A-B8BD801F0C43}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingJumpPad.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingMovingPlatform.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingPickup.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingPickup.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\Gameplay\SideScrollingSoftPlatform.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Gameplay</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_SideScrolling\Interfaces">
+      <UniqueIdentifier>{1C828FFF-3AE6-337C-9A31-6FD6B5983F72}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\Interfaces\SideScrollingInteractable.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Interfaces</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\Interfaces\SideScrollingInteractable.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\Interfaces</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingCameraManager.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingCameraManager.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingCharacter.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingCharacter.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingGameMode.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingGameMode.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingPlayerController.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\SideScrollingPlayerController.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling</Filter>
+    </ClInclude>
+    <Filter Include="Source\TimeRun\Variant_SideScrolling\UI">
+      <UniqueIdentifier>{C23261C1-7511-3EF1-B18D-0F856050C2EB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\TimeRun\Variant_SideScrolling\UI\SideScrollingUI.cpp">
+      <Filter>Source\TimeRun\Variant_SideScrolling\UI</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\TimeRun\Variant_SideScrolling\UI\SideScrollingUI.h">
+      <Filter>Source\TimeRun\Variant_SideScrolling\UI</Filter>
+    </ClInclude>
+    <None Include="..\..\TimeRun.uproject" />
+  </ItemGroup>
+</Project>

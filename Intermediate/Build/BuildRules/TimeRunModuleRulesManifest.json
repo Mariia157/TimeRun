@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"F:\\unreal projects\\TimeRun\\Source\\TimeRun\\TimeRun.Build.cs",
+		"F:\\unreal projects\\TimeRun\\Source\\TimeRun.Target.cs",
+		"F:\\unreal projects\\TimeRun\\Source\\TimeRunEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.0"
+}

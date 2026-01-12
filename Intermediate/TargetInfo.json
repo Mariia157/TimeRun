@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "TimeRun",
+			"Path": "..\\Source\\TimeRun.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "TimeRunEditor",
+			"Path": "..\\Source\\TimeRunEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
