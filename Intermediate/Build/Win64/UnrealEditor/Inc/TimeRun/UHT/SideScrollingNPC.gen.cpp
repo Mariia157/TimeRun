@@ -186,15 +186,15 @@ ASideScrollingNPC::~ASideScrollingNPC() {}
 // ********** End Class ASideScrollingNPC **********************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics
+struct Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_ASideScrollingNPC, ASideScrollingNPC::StaticClass, TEXT("ASideScrollingNPC"), &Z_Registration_Info_UClass_ASideScrollingNPC, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ASideScrollingNPC), 1014403241U) },
 	};
-}; // Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_2795153413{
+}; // Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_2795153413{
 	TEXT("/Script/TimeRun"),
-	Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_AI_SideScrollingNPC_h__Script_TimeRun_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };

@@ -20,7 +20,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 struct Z_Construct_UClass_ATimeRunGameMode_Statics;
 TIMERUN_API UClass* Z_Construct_UClass_ATimeRunGameMode_NoRegister();
 
-#define FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_INCLASS_NO_PURE_DECLS \
+#define FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesATimeRunGameMode(); \
 	friend struct ::Z_Construct_UClass_ATimeRunGameMode_Statics; \
@@ -31,7 +31,7 @@ public: \
 	DECLARE_SERIALIZER(ATimeRunGameMode)
 
 
-#define FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_ENHANCED_CONSTRUCTORS \
+#define FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ATimeRunGameMode(ATimeRunGameMode&&) = delete; \
 	ATimeRunGameMode(const ATimeRunGameMode&) = delete; \
@@ -41,12 +41,12 @@ public: \
 	NO_API virtual ~ATimeRunGameMode();
 
 
-#define FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_12_PROLOG
-#define FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_GENERATED_BODY \
+#define FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_12_PROLOG
+#define FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_INCLASS_NO_PURE_DECLS \
-	FID_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_ENHANCED_CONSTRUCTORS \
+	FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h_15_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -56,6 +56,6 @@ class ATimeRunGameMode;
 // ********** End Class ATimeRunGameMode ***********************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_TimeRun_Source_TimeRun_TimeRunGameMode_h
+#define CURRENT_FILE_ID FID_Unreal_projects_TimeRun_Source_TimeRun_TimeRunGameMode_h
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

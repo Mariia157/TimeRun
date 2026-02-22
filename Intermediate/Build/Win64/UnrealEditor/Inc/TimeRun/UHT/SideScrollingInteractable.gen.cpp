@@ -169,15 +169,15 @@ DEFINE_VTABLE_PTR_HELPER_CTOR_NS(, USideScrollingInteractable);
 // ********** End Interface USideScrollingInteractable *********************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics
+struct Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_USideScrollingInteractable, USideScrollingInteractable::StaticClass, TEXT("USideScrollingInteractable"), &Z_Registration_Info_UClass_USideScrollingInteractable, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(USideScrollingInteractable), 952896668U) },
 	};
-}; // Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics 
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_4230106189{
+}; // Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics 
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_4230106189{
 	TEXT("/Script/TimeRun"),
-	Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics::ClassInfo),
+	Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Unreal_projects_TimeRun_Source_TimeRun_Variant_SideScrolling_Interfaces_SideScrollingInteractable_h__Script_TimeRun_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0,
 };
